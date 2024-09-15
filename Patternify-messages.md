@@ -14,11 +14,8 @@ public class PublicConfiguration // This will generate an error because the clas
     public string Property { get; set; } = string.Empty;
 }
 ```
+
 ```csharp
-using Patternify.Singleton;
-
-namespace Patternify.Examples.Singleton.Configurations;
-
 [Singleton] 
 public partial class PublicConfiguration // Adding the keyword "partial" fixed an error
 {
