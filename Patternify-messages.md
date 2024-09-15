@@ -8,8 +8,8 @@ The class should be partial
 A class marked with this attribute should be partial. Add "partial" keyword.
 ### How to fix
 ```csharp
-[Singleton] // This will generate an error because the class is not partial
-public class PublicConfiguration // PF0001
+[Singleton] // PF0001
+public class PublicConfiguration // This will generate an error because the class is not partial
 {
     public string Property { get; set; } = string.Empty;
 }
